@@ -1,0 +1,5 @@
+MAP_COVERAGE 1.000 of 27860 ground-truth free cells (need >= 0.8) -> PASS
+MAP_IOU_STRICT 0.485 (cell-exact, info only)
+MAP_IOU 0.915 tol=2 cells (0.10 m): tp=1165 fp=0 fn=108 map_occ=1165 gt=1024 (need >= 0.7) -> PASS
+check_map: PASS
+RESULT check_map rc=0 dur=0s

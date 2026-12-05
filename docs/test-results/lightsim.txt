@@ -1,0 +1,42 @@
+    0.0  task 1 box_00->zone_E[0] queued
+    0.0  task 2 box_04->zone_E[1] queued
+    0.0  task 3 box_08->zone_E[2] queued
+    0.0  task 4 box_01->shelf_D[1] queued
+    0.0  task 5 box_06->shelf_D[2] queued
+    0.0  task 1 -> robot1
+    0.0  task 2 -> robot3
+    0.0  task 3 -> robot2
+    8.0  robot1 picked box_00
+    9.0  robot3 picked box_04
+   11.0  robot2 picked box_08
+   20.0  robot1 done task 1 (box_00)
+   20.0  task 6 box_03->shelf_A[0] queued
+   20.0  task 4 -> robot1
+   21.0  robot3 done task 2 (box_04)
+   21.0  task 7 box_09->shelf_B[1] queued
+   21.0  task 5 -> robot3
+   32.0  robot1 picked box_01
+   34.0  robot2 done task 3 (box_08)
+   34.0  task 8 box_02->shelf_C[2] queued
+   34.0  task 6 -> robot2
+   44.0  robot2 picked box_03
+   44.0  robot3 picked box_06
+   51.0  robot1 done task 4 (box_01)
+   51.0  task 9 box_07->shelf_A[1] queued
+   51.0  task 7 -> robot1
+   56.0  robot1 picked box_09
+   58.0  robot2 done task 6 (box_03)
+   58.0  task 8 -> robot2
+   64.0  robot2 picked box_02
+   64.0  robot3 done task 5 (box_06)
+   64.0  task 9 -> robot3
+   66.0  robot1 done task 7 (box_09)
+   73.0  robot2 done task 8 (box_02)
+   87.0  robot3 picked box_07
+   96.0  robot3 done task 9 (box_07)
+{"sim_time_s": 96.0, "tasks_done": 9, "tasks_failed": 0, "rejected": 0, "min_separation_m": 0.5, "collisions": 0, "deadlocks_resolved": 2, "per_robot_tasks": {"robot1": 3, "robot2": 3, "robot3": 3}, "metrics": {"tasks_per_hour": 337.5, "mean_task_time_s": 26.11, "max_task_time_s": 43.0, "mean_queue_wait_s": 13.56, "mean_idle_pct": 18.4, "total_traffic_wait_s": 18.0, "per_robot": {"robot1": {"tasks_done": 3, "idle_s": 30.0, "busy_s": 66.0, "traffic_wait_s": 1.0, "idle_pct": 31.2}, "robot2": {"tasks_done": 3, "idle_s": 23.0, "busy_s": 73.0, "traffic_wait_s": 4.0, "idle_pct": 24.0}, "robot3": {"tasks_done": 3, "idle_s": 0.0, "busy_s": 96.0, "traffic_wait_s": 13.0, "idle_pct": 0.0}}}, "wall_time_s": 0.01, "n_scenario_tasks": 9}
+PASS
+
+real	0m0.051s
+user	0m0.044s
+sys	0m0.007s

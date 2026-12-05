@@ -1,0 +1,8 @@
+ok   colcon build warehouse_interfaces
+ok   ros2 interface show warehouse_interfaces/action/MoveBox (string target_shelf)
+ok   ros2 interface show warehouse_interfaces/action/MoveBox (float32 place_error)
+ok   ros2 interface show warehouse_interfaces/msg/BoxState (geometry_msgs/Point position)
+ok   ros2 interface show warehouse_interfaces/msg/BoxStates (BoxState\[\] boxes)
+ok   python types import, MoveBox default slot -1, BoxStates round-trip
+check_interfaces: PASS
+RESULT check_interfaces rc=0 dur=2s

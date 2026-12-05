@@ -1,0 +1,5 @@
+LINT PASS
+
+real	0m0.493s
+user	0m2.963s
+sys	0m0.217s

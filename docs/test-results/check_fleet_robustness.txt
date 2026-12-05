@@ -1,0 +1,9 @@
+perm ('robot1', 'robot3', 'robot2'): done 6/6 sep 0.465 lock_waits 2 sim 368.4 s -> OK
+run 1: PASS
+perm ('robot2', 'robot1', 'robot3'): done 6/6 sep 0.465 lock_waits 2 sim 368.4 s -> OK
+run 2: PASS
+perm ('robot2', 'robot3', 'robot1'): done 6/6 sep 0.465 lock_waits 2 sim 368.4 s -> OK
+run 3: PASS
+check_fleet_robustness: 3/3
+check_fleet_robustness: PASS
+RESULT check_fleet_robustness rc=0 dur=0s

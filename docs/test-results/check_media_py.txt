@@ -1,0 +1,7 @@
+ok   overview: 1147 frames 480x270, first->last 1.02 % pixels changed
+ok   chase: 1147 frames 480x270, first->last 36.93 % pixels changed
+ok   overview.mp4: h264 480x270 114.7 s, 0.31 MB
+ok   chase.mp4: h264 480x270 114.7 s, 0.81 MB
+ok   demo.mp4: h264 960x270 114.7 s, 1.06 MB
+MEDIA_PASS out/media/check_launch_fleet (122.2 MB)
+RESULT check_media_py rc=0 dur=2s

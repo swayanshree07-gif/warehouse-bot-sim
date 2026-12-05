@@ -322,6 +322,7 @@ programs on the machine or the network.
    timeout 120 python3 scripts/run_lightsim.py -v    # 3 robots, 9 tasks in the 2D sim
    timeout 300 scripts/check_fleet_robustness.sh     # fleet logic, 3 runs
    ```
+   Latest run: all 172 tests and 13 non-GPU checks pass; the Isaac Sim checks were skipped (GPU busy). See [full results](docs/TEST_RESULTS.md).
    Run pytest in a shell **without** `env.sh` (the Isaac venv has no pytest).
    Expected: `170 passed, 1 skipped` and `PASS` from `run_lightsim.py`
    (9/9 tasks, 0 collisions, about 337.5 tasks/h; the report is written to

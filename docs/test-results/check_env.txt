@@ -1,0 +1,20 @@
+  OK   ROS_DOMAIN_ID=21
+  OK   discovery LOCALHOST
+  OK   ROS_NAMESPACE unset
+  OK   PAC_WS unset
+  OK   PATH clean
+  OK   AMENT_PREFIX_PATH clean
+  OK   LD_LIBRARY_PATH clean
+  OK   PYTHONPATH clean
+  OK   GZ_SIM_RESOURCE_PATH clean
+  OK   ROS_DISTRO=jazzy
+  OK   isaacsim importable (~/omniverse/isaacsim-env/bin/python)
+  OK   isaacsim.ros2.bridge extension present
+  OK   ros pkg slam_toolbox
+  OK   ros pkg nav2_bringup
+  OK   ros pkg nav2_simple_commander
+  OK   ros pkg rosbag2
+  OK   timeout available
+  OK   project size 657 MB < 4000
+check_env: PASS
+RESULT check_env rc=0 dur=1s

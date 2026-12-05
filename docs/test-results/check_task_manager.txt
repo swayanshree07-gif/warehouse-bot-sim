@@ -1,0 +1,14 @@
+ok   colcon build
+ok   box_09 -> shelf_D auto slot succeeds into slot 1
+ok   feedback states in order
+ok   unknown box aborts
+ok   occupied slot aborts
+ok   two queued goals succeed (slots 0 and 2)
+ok   queued goals ran in order (box_00 box_01)
+ok   shelf_D full -> no free slot
+ok   cancel mid-task
+ok   mocked nav failure aborts with reason
+ok   missing box aborts
+ok   other box still moves (place_error 0)
+check_task_manager: PASS
+RESULT check_task_manager rc=0 dur=35s

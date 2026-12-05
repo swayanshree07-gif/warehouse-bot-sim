@@ -1,0 +1,12 @@
+ok   colcon build
+ok   fleet_manager ready
+ok   client: all tasks done
+     task 1: box_00 -> zone_E[0] done by robot1
+     task 2: box_04 -> zone_E[1] done by robot3
+     task 3: box_08 -> zone_E[2] done by robot2
+     task 4: box_01 -> shelf_D[1] done by robot1
+     task 5: box_03 -> shelf_A[0] done by robot3
+     task 6: box_09 -> shelf_B[1] done by robot2
+     robots used ['robot1', 'robot2', 'robot3'], collisions 0, min sep 0.5 m, 385.7 tasks/h (sim time)
+check_fleet_manager: PASS
+RESULT check_fleet_manager rc=0 dur=11s
