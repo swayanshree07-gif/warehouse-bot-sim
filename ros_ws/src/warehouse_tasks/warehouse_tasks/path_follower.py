@@ -1,7 +1,7 @@
-"""Day 21: traffic-manager path follower for the fleet (pure Python, no ROS).
+"""Traffic-manager path follower for the fleet (pure Python, no ROS).
 
-Decision (Day 21): instead of 3 Nav2 stacks (~9 lifecycle nodes + 3 costmap
-pairs per robot), the fleet is driven by the Day 16 TrafficManager: it plans and
+Decision: instead of 3 Nav2 stacks (~9 lifecycle nodes + 3 costmap
+pairs per robot), the fleet is driven by the TrafficManager: it plans and
 reserves cells, and a tiny per-robot controller turns "go to the centre of this
 cell" into (v, w) commands. Ticks are synchronous: the manager only advances
 once every robot that was told to move has reached its cell centre, so the

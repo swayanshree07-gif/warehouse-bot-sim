@@ -1,4 +1,4 @@
-"""Validate a recorded rosbag (Day 25).
+"""Validate a recorded rosbag.
 
   python3 scripts/check_bag.py BAG_DIR [--max-mb 300] [--need /clock,/odom,...]
 

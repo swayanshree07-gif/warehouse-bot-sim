@@ -1,4 +1,4 @@
-"""Day 16: traffic manager for the fleet (pure Python, no ROS).
+"""Traffic manager for the fleet (pure Python, no ROS).
 
 Model
 -----
@@ -208,8 +208,8 @@ class TrafficManager:
         self.tick_no = 0
         self.deadlocks = 0
         self.yields = 0
-        self.pinned = set()     # Day 25: robots docked at a shelf; never asked to step aside
-        self.ghosts = {}        # Day 25: extra cell -> robot name (docked robot overhangs it)
+        self.pinned = set()     # robots docked at a shelf; never asked to step aside
+        self.ghosts = {}        # extra cell -> robot name (docked robot overhangs it)
 
     # ---- setup -------------------------------------------------------
     def add_robot(self, name, cell, priority=None):

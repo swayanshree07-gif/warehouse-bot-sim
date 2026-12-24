@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
-# Day 18: headless light-sim fleet scenario + metrics check.
+# Headless light-sim fleet scenario + metrics check.
 # Exit 0 iff 9/9 tasks done, 0 collisions, min sep >= 0.5 m, tasks/hour >= floor,
 # and the JSON report has every metric key.
 set -euo pipefail
 cd "$(dirname "$0")/.."
-FLOOR="${MIN_TPH:-200}"   # measured 337.5/h on Day 18; floor leaves ~40 % margin
+FLOOR="${MIN_TPH:-200}"   # measured 337.5/h; floor leaves ~40 % margin
 OUT="${OUT:-out/fleet/scenario_report.json}"
 timeout 120 /usr/bin/python3 scripts/run_lightsim.py --out "$OUT" --min-tph "$FLOOR"
 /usr/bin/python3 - "$OUT" <<'PY'

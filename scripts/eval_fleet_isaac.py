@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Day 25: evaluate a check_fleet_isaac run.
+"""Evaluate a check_fleet_isaac run.
 
   eval_fleet_isaac.py SIM_LOG REPORT_JSON CLIENT_RC PEAK_VRAM RAM_MB
 PASS iff: client saw every task done (rc 0), report has 6 done / 0 failed,

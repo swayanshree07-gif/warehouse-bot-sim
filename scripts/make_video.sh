@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Turn captured camera frames into mp4 videos (Day 26).
+# Turn captured camera frames into mp4 videos.
 #
 #   scripts/make_video.sh MEDIA_DIR [FPS]
 #

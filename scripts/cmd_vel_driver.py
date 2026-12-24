@@ -2,7 +2,7 @@
 
   python3 scripts/cmd_vel_driver.py vx,wz,seconds [vx,wz,seconds ...]
 Waits for a subscriber, publishes each segment at 20 Hz (wall clock) and sends
-zero twists at the end. Used by scripts/check_cmd_vel.sh (Day 4).
+zero twists at the end. Used by scripts/check_cmd_vel.sh.
 """
 import os
 import sys

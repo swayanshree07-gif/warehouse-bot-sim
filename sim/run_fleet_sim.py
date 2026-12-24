@@ -1,11 +1,11 @@
-"""Headless warehouse with 3 namespaced robots (Day 19).
+"""Headless warehouse with 3 namespaced robots.
 
 Each robot robotN gets /robotN/cmd_vel, /robotN/odom, /robotN/scan,
 /robotN/joint_states and TF robotN/odom->robotN/base_link (+ static
 robotN/base_link->robotN/laser) on the shared /tf, /tf_static. One /clock.
 Prints SIM_READY, then `FPOSE t= robot1=x,y,yaw robot2=... robot3=...` every
 --pose-every sim s, and `VRAM_MB=<n>` (nvidia-smi, whole GPU) every 5 s.
-Day 22: each robot also gets a namespaced lift + virtual gripper
+Each robot also gets a namespaced lift + virtual gripper
 (/robotN/lift/command, /robotN/lift/height, /robotN/gripper/{attach,detach,held})
 and one global /boxes (BoxStates with holder = robot namespace). Prints
 `FBOXES t= ...` every --box-every sim s. --starts overrides spawn poses:
@@ -28,7 +28,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument("--seconds", type=float, default=90.0)
 ap.add_argument("--pose-every", type=float, default=0.5)
 ap.add_argument("--box-every", type=float, default=1.0)
-ap.add_argument("--capture", default="", help="write overview + robot1 chase PNG frames here (Day 26)")
+ap.add_argument("--capture", default="", help="write overview + robot1 chase PNG frames here")
 ap.add_argument("--capture-every", type=float, default=0.5, help="sim seconds between frames")
 ap.add_argument("--capture-res", default="480x270", help="WxH of each camera")
 ap.add_argument("--starts", nargs="*", default=[], help="ns=x,y,yaw_deg overrides")

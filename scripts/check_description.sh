@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Day 8 check: ros_ws builds, `ros2 launch warehouse_bringup description.launch.py`
+# Check: ros_ws builds, `ros2 launch warehouse_bringup description.launch.py`
 # publishes /robot_description and the static TFs of the URDF (base_link->laser
 # at LASER_POS, base_link->base_footprint). No sim needed. Exit 0 = PASS.
 # Log: out/logs/check_description.log

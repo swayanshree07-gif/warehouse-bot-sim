@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Day 9 check: with the sim running, slam_toolbox (warehouse_bringup
+# Check: with the sim running, slam_toolbox (warehouse_bringup
 # slam.launch.py) publishes /map and TF map->odom, and the map grows while the
 # robot drives a scripted route down the central aisle and back.
 # Exit 0 = PASS. Logs: out/logs/check_slam*.log. Map snapshots: out/maps/check_slam_*.

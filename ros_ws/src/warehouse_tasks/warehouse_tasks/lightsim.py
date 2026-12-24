@@ -1,4 +1,4 @@
-"""Light 2D fleet simulator (Day 17) - no GPU, pure Python.
+"""Light 2D fleet simulator - no GPU, pure Python.
 
 Used to test fleet logic quickly and as the fallback simulator when a
 3-robot Isaac scene does not fit in 8 GB VRAM.

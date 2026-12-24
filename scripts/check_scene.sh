@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Day 2 check: build + save warehouse USD headless, boxes must stay at rest.
+# Check: build + save warehouse USD headless, boxes must stay at rest.
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 source "$ROOT/env.sh"
 source "$ROOT/scripts/lib.sh"

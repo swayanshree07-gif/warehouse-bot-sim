@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Day 3 check: diff-drive robot drives 1 m, turns 90 deg, lifts, never flips.
+# Check: diff-drive robot drives 1 m, turns 90 deg, lifts, never flips.
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 source "$ROOT/env.sh"
 source "$ROOT/scripts/lib.sh"

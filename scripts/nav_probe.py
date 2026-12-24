@@ -1,4 +1,4 @@
-"""Nav2 probe (Days 12-13): lifecycle states, AMCL vs ground truth, goals.
+"""Nav2 probe: lifecycle states, AMCL vs ground truth, goals.
 
   python3 scripts/nav_probe.py --sim-log out/logs/x_sim.log [--start=-2,0,0]
       [--goal x,y,yaw_deg ...] [--max-amcl-err 0.2] [--max-goal-err 0.25]
@@ -11,7 +11,7 @@ exits 0 only if every check passes:
   - all Nav2 lifecycle nodes report `active`
   - AMCL pose within --max-amcl-err of ground truth (at start and after each goal)
   - each goal SUCCEEDED and the true final position is within --max-goal-err
-With --localizer slam (Day 14: nav2.launch.py slam:=true) slam_toolbox replaces
+With --localizer slam (nav2.launch.py slam:=true) slam_toolbox replaces
 map_server + AMCL, the localisation estimate is TF map->base_link, and the
 known area of /map must grow during the goals.
 """

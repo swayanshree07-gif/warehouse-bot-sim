@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Day 20 check: docking accuracy. Sim + Nav2/AMCL on the packaged map, then
+# Check: docking accuracy. Sim + Nav2/AMCL on the packaged map, then
 # scripts/dock_probe.py docks at 5 slots (Nav2 to the approach pose, RosRobot
 # dock, undock) and compares the sim's ground-truth pose with the registry
 # dock pose. PASS = 5/5 trials within 3 cm and 3 deg.

@@ -1,5 +1,5 @@
 """Compare a saved occupancy map (map_saver PGM + YAML) with the scene's
-ground truth (pure Python, Days 10-11).
+ground truth (pure Python).
 
   python3 sim/map_eval.py out/maps/warehouse.yaml [--start=-2,0,0]
       [--min-coverage 0.8] [--min-iou 0.7] [--tol-cells 2]
@@ -9,7 +9,7 @@ i.e. the sim start pose (x, y, yaw) in world coordinates. Coverage = fraction
 of ground-truth free cells (room interior minus racks, eroded by MARGIN so
 edge effects don't count) that are free (254) in the trinary PGM.
 
-Occupied IoU (Day 11): a 2D lidar only sees obstacle *surfaces*, so the
+Occupied IoU: a 2D lidar only sees obstacle *surfaces*, so the
 ground-truth occupied set G is the set of map cells that contain a visible
 obstacle edge (an edge whose outside is free floor), and the map's set M is
 its occupied (0) cells. With a tolerance of t cells (Chebyshev dilation, to
@@ -186,7 +186,7 @@ def main():
     ap.add_argument("--start", default="-2,0,0")
     ap.add_argument("--min-coverage", type=float, default=0.8)
     ap.add_argument("--min-iou", type=float, default=None,
-                    help="also check occupied-cell IoU (Day 11 gate: 0.7)")
+                    help="also check occupied-cell IoU (gate: 0.7)")
     ap.add_argument("--tol-cells", type=int, default=2)  # 0.10 m at 5 cm cells
     a = ap.parse_args()
     sx, sy, syaw = (float(v) for v in a.start.split(","))

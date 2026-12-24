@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Day 26 check: headless camera capture -> PNG frames -> mp4.
+# Check: headless camera capture -> PNG frames -> mp4.
 #   scripts/check_media.sh
 # Starts the sim with --capture out/media/check_media (overview + chase camera,
 # 480x270, one frame per 0.5 sim-s), drives the robot over /cmd_vel (forward

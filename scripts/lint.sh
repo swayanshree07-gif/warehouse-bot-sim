@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Day 28: lint check. flake8 (config in .flake8) on all project Python,
+# Lint check. flake8 (config in .flake8) on all project Python,
 # bash -n on all shell scripts. PASS if both are clean.
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ROOT" || exit 1

@@ -1,11 +1,11 @@
-"""fleet_manager ROS 2 node (Day 23).
+"""fleet_manager ROS 2 node.
 
 Takes pick/drop tasks over ROS 2, assigns each to the nearest free robot
 (`FleetManager`), runs them on a backend and publishes the fleet state.
 
 Backend "light" (the only one so far): the pure-Python `LightSim` stepped in
 real time by a timer (one traffic tick every `tick_period` wall seconds), so
-the node is testable with no GPU. Day 24 adds an Isaac backend that gates
+the node is testable with no GPU. adds an Isaac backend that gates
 each robot's next path segment instead.
 
 Interface (decision: plain std_msgs/String so no new interface package

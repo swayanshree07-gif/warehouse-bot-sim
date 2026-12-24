@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Day 19 check: Isaac scene with 3 namespaced robots on domain 21.
+# Check: Isaac scene with 3 namespaced robots on domain 21.
 # PASS = all 9 /robotN/{cmd_vel,odom,scan} topics present, robotN TF frames on /tf,
 # driving /robot2/cmd_vel moves robot2 >= 0.5 m while robot1/robot3 move < 0.05 m,
 # and peak GPU memory < 7000 MB. Log: out/logs/check_fleet_sim.log

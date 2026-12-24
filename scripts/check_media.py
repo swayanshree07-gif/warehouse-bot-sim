@@ -1,4 +1,4 @@
-"""Validate captured frames and videos (Day 26).
+"""Validate captured frames and videos.
 
   /usr/bin/python3 scripts/check_media.py MEDIA_DIR [--min-frames N]
         [--cameras overview,chase] [--need-video] [--min-change 0.1]

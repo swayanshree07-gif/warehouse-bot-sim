@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Day 27: fleet robustness without the GPU (CLAUDE.md fallback to the light sim).
+# Fleet robustness without the GPU (fallback to the light sim).
 # 3 runs in a row of (a) the light-sim scenario (check_fleet_scenario.sh) and
 # (b) the FleetExecutor (the Isaac backend's brain) on kinematic robots with a
 # different start permutation each run, 6 chained tasks, shelf lock checked.

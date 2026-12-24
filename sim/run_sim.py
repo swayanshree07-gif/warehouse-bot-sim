@@ -1,7 +1,7 @@
-"""Headless warehouse sim with the robot and ROS 2 bridge (Days 4+).
+"""Headless warehouse sim with the robot and ROS 2 bridge.
 
 Publishes /clock, /odom, TF odom->base_link, /joint_states, /scan + static TF
-base_link->laser; subscribes /cmd_vel. Days 16-17: sim/box_handler.py adds /lift/command,
+base_link->laser; subscribes /cmd_vel. sim/box_handler.py adds /lift/command,
 /lift/height, /gripper/attach|detach (Trigger) and /gripper/held, and prints
 `BOXES t= lift= held= box_00=x,y,z ...` every --box-every s plus GRIP_*/LIFT_CMD
 event lines. Paced to real time by default (the
@@ -27,7 +27,7 @@ ap.add_argument("--no-realtime", action="store_true")
 ap.add_argument("--pose-every", type=float, default=0.25)
 ap.add_argument("--box-every", type=float, default=1.0)
 ap.add_argument("--start", default="-2,0,0", help="x,y,yaw_deg")
-ap.add_argument("--capture", default="", help="write camera PNG frames to this dir (Day 26)")
+ap.add_argument("--capture", default="", help="write camera PNG frames to this dir")
 ap.add_argument("--capture-every", type=float, default=0.5, help="sim seconds between frames")
 ap.add_argument("--capture-res", default="480x270", help="WxH of each camera")
 args = ap.parse_args()

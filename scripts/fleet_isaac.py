@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Fleet manager, Isaac backend (Day 25).
+"""Fleet manager, Isaac backend.
 
   python3 scripts/fleet_isaac.py [--out out/fleet_isaac_report.json] [--timeout 700]
-Same interface as the light fleet_manager node (Day 23):
+Same interface as the light fleet_manager node:
   /fleet/tasks  (sub, String "box_id shelf_id")   /fleet/status (pub, String JSON, 2 Hz)
 Poses: TF map -> robotN/base_footprint (AMCL). Commands: /robotN/cmd_vel at 10 Hz.
 Docking: approach pose, face the rack, lidar rack-face measurement (rack_align)
@@ -73,7 +73,7 @@ def main():
         node.create_subscription(LaserScan, f"/{n}/scan", lambda m, n=n: scans.__setitem__(n, m), 5)
 
     def measure(n, shelf, slot):
-        """Lidar dock pose in robot n's base frame (rack_align, Day 20) or None."""
+        """Lidar dock pose in robot n's base frame (rack_align) or None."""
         scan = scans.get(n)
         if scan is None:
             return None

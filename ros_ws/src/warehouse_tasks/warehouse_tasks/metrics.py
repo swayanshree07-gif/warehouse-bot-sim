@@ -1,4 +1,4 @@
-"""Fleet throughput metrics (Day 18), pure Python.
+"""Fleet throughput metrics, pure Python.
 
 compute_metrics(tasks, robot_time, sim_time_s) where
 - tasks: iterable with .state, .t_submit, .t_assign, .t_done, .robot

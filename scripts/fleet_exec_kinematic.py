@@ -1,4 +1,4 @@
-"""Day 27: run the FleetExecutor on kinematic robots (see tests/test_fleet_exec.py).
+"""Run the FleetExecutor on kinematic robots (see tests/test_fleet_exec.py).
 --perm i rotates the start poses among the robots. Exit 0 iff 6/6 tasks done,
 min separation >= 0.45 m and never two robots docked at one shelf."""
 import argparse

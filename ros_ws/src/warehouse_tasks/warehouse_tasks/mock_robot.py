@@ -1,4 +1,4 @@
-"""Mock robot backend for the MoveBox state machine (Day 19).
+"""Mock robot backend for the MoveBox state machine.
 
 Simulates the robot pose, lift height, held box and box positions at the level
 of the backend interface in mission.py, with no physics. Used by the unit tests
@@ -8,7 +8,7 @@ and by `task_manager --ros-args -p backend:=mock` (no sim needed).
             `fail_once`), e.g. {"navigate": "goal unreachable"}
   step_time seconds each call sleeps (to make feedback/cancel observable)
   missing   box ids that are not where the registry says (moved to the floor
-            far away), like the sim's /sim/remove_box (Day 22)
+            far away), like the sim's /sim/remove_box
 """
 import math
 import time

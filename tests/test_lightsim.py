@@ -1,4 +1,4 @@
-"""Day 17: light 2D fleet simulator - 3 robots, 9 tasks, separation."""
+"""Light 2D fleet simulator - 3 robots, 9 tasks, separation."""
 import os
 import random
 import subprocess

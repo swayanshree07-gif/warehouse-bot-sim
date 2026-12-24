@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Day 11: map quality check without the sim. Compares a saved map
+# Map quality check without the sim. Compares a saved map
 # (default out/maps/warehouse.yaml, made by scripts/map_warehouse.sh) with the
 # scene geometry: free-area coverage >= 80 % and occupied-cell IoU >= 0.7
 # (2-cell tolerance; see sim/map_eval.py). Exit 0 = PASS.

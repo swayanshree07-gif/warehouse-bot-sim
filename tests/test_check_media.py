@@ -1,4 +1,4 @@
-"""scripts/check_media.py on synthetic frames (Day 26)."""
+"""scripts/check_media.py on synthetic frames."""
 import os
 import shutil
 import subprocess

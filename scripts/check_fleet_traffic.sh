@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Day 24 check: traffic reservations in the Isaac run. robot1 and robot3 swap
+# Check: traffic reservations in the Isaac run. robot1 and robot3 swap
 # places head-on along the y=0 aisle (a guaranteed deadlock that the traffic
 # manager must resolve by priority yield) while robot2 crosses down the middle.
 # Each robot's next cell is only entered once it is reserved (FleetFollower).

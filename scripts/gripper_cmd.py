@@ -1,4 +1,4 @@
-"""Command the sim lift and virtual gripper over ROS 2 (Days 16-17).
+"""Command the sim lift and virtual gripper over ROS 2.
 
   python3 scripts/gripper_cmd.py lift 0.25 [--tol 0.01] [--timeout 15]
       publish /lift/command and wait until /lift/height is within --tol;
@@ -63,7 +63,7 @@ def main():
     ap.add_argument("value", nargs="?", type=float)
     ap.add_argument("--tol", type=float, default=0.01)
     ap.add_argument("--timeout", type=float, default=15.0)
-    ap.add_argument("--ns", default="", help="robot namespace, e.g. robot2 (Day 22 fleet)")
+    ap.add_argument("--ns", default="", help="robot namespace, e.g. robot2 (fleet)")
     a = ap.parse_args()
     rclpy.init()
     node = rclpy.create_node("gripper_cmd", namespace=a.ns.strip("/"))

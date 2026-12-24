@@ -1,4 +1,4 @@
-"""Day 2 check: build the warehouse headless, save it, simulate, verify boxes rest.
+"""Check: build the warehouse headless, save it, simulate, verify boxes rest.
 
 Usage (via scripts/check_scene.sh): python sim/check_scene.py [--frames 200]
 Writes out/warehouse.usd. Exit 0 = PASS.

@@ -1,4 +1,4 @@
-"""Parse the `FBOXES` lines printed by sim/run_fleet_sim.py (Day 22), pure Python."""
+"""Parse the `FBOXES` lines printed by sim/run_fleet_sim.py, pure Python."""
 
 
 def parse_fboxes(line):

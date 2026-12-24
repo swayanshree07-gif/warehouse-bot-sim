@@ -1,4 +1,4 @@
-"""System health check for the full stack (Day 24).
+"""System health check for the full stack.
 
   python3 scripts/health_check.py [--slam] [--timeout 120] [--no-tasks]
 

@@ -1,4 +1,4 @@
-"""Lift command + virtual box gripper over ROS 2 (Days 16-17).
+"""Lift command + virtual box gripper over ROS 2.
 
 Runs inside the sim process as a plain rclpy node (system Jazzy rclpy works in
 the Isaac Sim 6.2 venv, both are Python 3.12), spun without blocking once per
@@ -12,16 +12,16 @@ frame from sim/run_sim.py. Import after SimulationApp exists.
                                          GRIP_REACH ahead of base_link
   /gripper/detach std_srvs/Trigger        release the held box
   /gripper/held   std_msgs/String (pub)   held box id or "" (~10 Hz)
-  /boxes          warehouse_interfaces/BoxStates (pub, ~10 Hz, Day 23):
+  /boxes          warehouse_interfaces/BoxStates (pub, ~10 Hz):
                   ground truth of every box (map frame, shelf/slot from
                   sim/box_state.py, held flag)
-  /sim/remove_box std_msgs/String (sub)   test hook (Day 22): teleport that box
+  /sim/remove_box std_msgs/String (sub)   test hook: teleport that box
                   onto the floor in the SE corner, i.e. it goes "missing"
 
 Attach creates a UsdPhysics.FixedJoint lift <-> box at the *current* relative
 pose (no snapping), so the box rides on the lift carriage; detach removes the
-joint and the box is a free rigid body again. Decision (Day 5 session): no
-custom interfaces yet (they come with warehouse_interfaces on Day 18); Trigger
+joint and the box is a free rigid body again. Decision: no
+custom interfaces yet (they come with warehouse_interfaces); Trigger
 reports the box id in its message.
 """
 import math
@@ -60,7 +60,7 @@ def _yaw(q):
 class BoxHandler:
     def __init__(self, stage, robot="/World/Robot", boxes_root="/World/Boxes", ns="", peers=None,
                  owns_boxes=True):
-        """ns: robot namespace (Day 22 fleet, "" = single robot). peers: list shared by
+        """ns: robot namespace (fleet, "" = single robot). peers: list shared by
         every handler in the sim (self is appended) so attach never grabs a box another
         robot holds and /boxes reports the holder. Only the owns_boxes handler
         publishes /boxes and serves /sim/remove_box."""

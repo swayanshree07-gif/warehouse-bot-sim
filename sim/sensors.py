@@ -1,4 +1,4 @@
-"""Robot sensors (Day 6): planar 2D lidar from a PhysX raycast sensor.
+"""Robot sensors: planar 2D lidar from a PhysX raycast sensor.
 
 Import after SimulationApp exists and after enable_ros_extensions() (which also
 enables isaacsim.sensors.experimental.physics + isaacsim.sensors.physics.nodes).

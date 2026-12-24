@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Day 18 check: warehouse_interfaces builds, `ros2 interface show` prints the
+# Check: warehouse_interfaces builds, `ros2 interface show` prints the
 # definitions and the generated Python types import and round-trip.
 # No sim needed. Exit 0 = PASS. Log: out/logs/check_interfaces.log
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"

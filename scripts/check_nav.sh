@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
-# Days 12-13 check: sim + Nav2 (warehouse_bringup nav2.launch.py: saved map,
+# Check: sim + Nav2 (warehouse_bringup nav2.launch.py: saved map,
 # AMCL, RPP controller). scripts/nav_probe.py checks that all Nav2 lifecycle
 # nodes are active, AMCL is within 0.2 m of ground truth, then sends
 # NavigateToPose goals (map frame) and checks each true final position is
 # within 0.25 m of the goal. Exit 0 = PASS. Logs: out/logs/check_nav*.log
 #   scripts/check_nav.sh [--slam] [--goal x,y,yaw_deg ...]   (default: 3-goal tour)
-# --slam (Day 14): Nav2 on slam_toolbox's live map instead of the saved map +
+# --slam: Nav2 on slam_toolbox's live map instead of the saved map +
 # AMCL (nav2.launch.py slam:=true); the localisation check uses TF
 # map->base_link, and /map must grow. Logs then go to out/logs/check_nav_slam*.
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Day 24: evaluate a check_fleet_traffic run from its logs.
+"""Evaluate a check_fleet_traffic run from its logs.
 
   eval_fleet_traffic.py SIM_LOG FOLLOW_LOG "robot1=x,y ..." PEAK_VRAM RAM_MB
 Ground-truth min pairwise separation over every FPOSE line, final goal error

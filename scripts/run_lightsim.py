@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Run the light 2D fleet scenario headless (Day 17). Writes a JSON report.
+"""Run the light 2D fleet scenario headless. Writes a JSON report.
 
 Usage: timeout 120 python3 scripts/run_lightsim.py [--out out/fleet/lightsim.json]
 Exit 0 only if every task is done, no collisions, min separation >= 0.5 m
-and tasks/hour >= --min-tph. The report includes throughput metrics (Day 18).
+and tasks/hour >= --min-tph. The report includes throughput metrics.
 """
 import argparse
 import json

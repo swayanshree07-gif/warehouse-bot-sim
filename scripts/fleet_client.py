@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Send tasks to /fleet/tasks and wait on /fleet/status (Day 23).
+"""Send tasks to /fleet/tasks and wait on /fleet/status.
 
 Usage: python3 scripts/fleet_client.py [--timeout 90] "box_00 zone_E" "box_04 zone_E" ...
 Prints FLEET_STATUS <json> (the final status) and exits 0 when every sent

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Day 26 check: one command runs the whole fleet demo.
+# Check: one command runs the whole fleet demo.
 #   scripts/launch_all.sh --fleet --tasks --record DIR --media DIR
 #  1. FLEET_READY, then the 6 demo tasks finish (FLEET_TASKS rc=0)
 #  2. ALL_STOPPED and no sim / Kit / ROS processes of this project are left

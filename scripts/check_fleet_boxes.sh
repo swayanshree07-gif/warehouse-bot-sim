@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Day 22 check: per-robot box handling in the 3-robot Isaac scene.
+# Check: per-robot box handling in the 3-robot Isaac scene.
 # Spawns robot1/2/3 at the registry dock poses of box_00 (shelf_A:0),
 # box_04 (shelf_B:1) and box_07 (shelf_C:1), then in parallel per robot:
 #   /robotN/gripper/attach -> must return that robot's box,

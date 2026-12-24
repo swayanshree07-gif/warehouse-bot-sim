@@ -7,8 +7,8 @@ Must be imported after SimulationApp exists (needs pxr). Layout:
     lift                    rigid body plate, prismatic joint along z
     joints/                 joint prims (left_wheel_joint, right_wheel_joint, lift_joint)
 Wheel joints have velocity drives (stiffness 0); the lift has a position drive.
-Drive targets are plain USD attributes, so a test can set them directly; Day 4
-replaces that with an OmniGraph ArticulationController fed by /cmd_vel.
+Drive targets are plain USD attributes, so a test can set them directly; the full
+sim replaces that with an OmniGraph ArticulationController fed by /cmd_vel.
 """
 import math
 
@@ -101,7 +101,7 @@ def build_robot(stage, path="/World/Robot", x=0.0, y=0.0, yaw=0.0):
         cyl.CreateAxisAttr("Y")
         _bind(cyl.GetPrim(), v_wheel)
         # Collider: an invisible sphere of the wheel radius. PhysX cylinder
-        # colliders (convex approximations) made the robot veer/roll on Day 3;
+        # colliders (convex approximations) made the robot veer/roll;
         # a sphere has exactly one smooth contact point.
         col = UsdGeom.Sphere.Define(stage, f"{path}/{side}_wheel/collider")
         col.CreateRadiusAttr(P.WHEEL_RADIUS)

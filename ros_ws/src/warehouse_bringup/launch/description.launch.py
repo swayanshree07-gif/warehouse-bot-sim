@@ -1,4 +1,4 @@
-"""robot_state_publisher with the generated URDF (Day 8).
+"""robot_state_publisher with the generated URDF.
 
   ros2 launch warehouse_bringup description.launch.py [use_sim_time:=true]
 

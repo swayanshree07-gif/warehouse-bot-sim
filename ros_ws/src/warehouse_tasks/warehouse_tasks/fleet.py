@@ -1,7 +1,7 @@
-"""Fleet core (Day 15): robots, pick/drop tasks and nearest-free-robot assignment.
+"""Fleet core: robots, pick/drop tasks and nearest-free-robot assignment.
 
 Pure Python (no ROS) so it is unit tested and shared by the light simulator
-(Day 17) and the ROS 2 fleet_manager node (Day 23).
+ and the ROS 2 fleet_manager node.
 
 Rules:
 - Tasks are queued FIFO. `dispatch()` hands out tasks in queue order; each

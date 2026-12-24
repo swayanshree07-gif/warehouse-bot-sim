@@ -5,7 +5,7 @@ Output: `ODOM_PROBE {...}` with message rates (per wall-clock second), the last
 odom pose, the odom->base_link transform looked up through tf2 and the last
 joint positions, plus `joint_travel`: per-joint position change over the
 window, unwrapped (PhysX reports revolute positions wrapped into [-2pi, 2pi]).
-Used by scripts/check_odom.sh (Day 5).
+Used by scripts/check_odom.sh.
 """
 import argparse
 import json

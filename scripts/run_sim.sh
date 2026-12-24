@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# One-shot sim launcher (Day 7): warehouse + robot + ROS 2 bridge, headless.
+# One-shot sim launcher: warehouse + robot + ROS 2 bridge, headless.
 #
 #   scripts/run_sim.sh [--seconds N] [--start=x,y,yaw_deg] [other sim/run_sim.py args]
 #
@@ -23,7 +23,7 @@ while [ $# -gt 0 ]; do
     *) PASS+=("$1"); shift ;;
   esac
 done
-# CLAUDE.md: every sim run <= 15 min. Leave 60 s for startup + shutdown.
+# Every sim run <= 15 min. Leave 60 s for startup + shutdown.
 [ "$SECONDS_ARG" -gt 840 ] 2>/dev/null && SECONDS_ARG=840
 
 timeout --kill-after=20 900 python "$ROOT/sim/run_sim.py" --seconds "$SECONDS_ARG" "${PASS[@]}" >"$LOG" 2>&1 &

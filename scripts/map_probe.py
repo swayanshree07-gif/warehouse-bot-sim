@@ -3,7 +3,7 @@
   python3 scripts/map_probe.py [--wait 30]
 Reports size, resolution, origin, counts of free (0) / occupied (>=65) /
 unknown (-1) cells, the map stamp and the map->odom transform. Used by
-scripts/check_slam.sh (Day 9).
+scripts/check_slam.sh.
 """
 import argparse
 import json

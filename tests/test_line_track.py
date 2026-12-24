@@ -1,4 +1,4 @@
-"""Day 20: docking line-tracking law on an ideal unicycle (no sim)."""
+"""Docking line-tracking law on an ideal unicycle (no sim)."""
 import math
 import os
 import random

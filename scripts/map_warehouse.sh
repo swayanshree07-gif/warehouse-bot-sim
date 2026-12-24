@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Day 10: build the warehouse map. Starts the sim (scripts/run_sim.sh) and
+# Build the warehouse map. Starts the sim (scripts/run_sim.sh) and
 # slam_toolbox (warehouse_bringup slam.launch.py), drives a scripted
 # exploration loop around all four racks with scripts/waypoint_driver.py,
 # saves out/maps/warehouse.{pgm,yaml} and checks coverage against the scene

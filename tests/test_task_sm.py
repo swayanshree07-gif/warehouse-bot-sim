@@ -1,4 +1,4 @@
-"""Day 19: MoveBox registry validation + pick/place state machine on a mock robot."""
+"""MoveBox registry validation + pick/place state machine on a mock robot."""
 import os
 import sys
 

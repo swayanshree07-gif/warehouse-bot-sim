@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Day 21: drive the 3 Isaac robots to goals with the traffic manager.
+"""Drive the 3 Isaac robots to goals with the traffic manager.
 
   python3 scripts/fleet_follow.py robot1=x,y robot2=x,y robot3=x,y [--timeout 240]
 Goals are in the map frame. Poses come from TF map -> robotN/base_footprint

@@ -1,4 +1,4 @@
-"""Day 25: FleetExecutor on kinematic unicycle robots (no ROS, no GPU)."""
+"""FleetExecutor on kinematic unicycle robots (no ROS, no GPU)."""
 import math
 import os
 import sys
@@ -120,7 +120,7 @@ def test_drop_redocks_to_cancel_held_box_offset():
 
 
 def test_drop_redocks_at_most_twice():
-    """Day 26: a re-dock can stop short, so the offset is re-checked; at most 2 re-docks."""
+    """A re-dock can stop short, so the offset is re-checked; at most 2 re-docks."""
     calls = []
 
     def place_error(n, box, slot):
@@ -136,7 +136,7 @@ def test_drop_redocks_at_most_twice():
 
 
 def test_idle_robots_park_off_shelf_fronts():
-    """Day 26: after each task the robot parks off the shelf-front cells."""
+    """After each task the robot parks off the shelf-front cells."""
     ex = make()
     for b, s in TASKS:
         ex.submit(b, s)
@@ -154,7 +154,7 @@ def test_idle_robots_park_off_shelf_fronts():
 
 
 def test_shelf_lock_one_robot_per_shelf():
-    """Day 27: never two robots docking/undocking at the same shelf."""
+    """Never two robots docking/undocking at the same shelf."""
     ex = make()
     for b, s in TASKS:
         ex.submit(b, s)
@@ -180,7 +180,7 @@ def test_shelf_lock_one_robot_per_shelf():
 
 
 def test_redock_remeasures_with_lidar():
-    """Day 27: a drop re-dock backs up, measures the rack again and docks on
+    """A drop re-dock backs up, measures the rack again and docks on
     the fresh measurement shifted by the held-box offset."""
     from warehouse_tasks.rack_align import wrap
     meas, errs, drops = [], [], {}
@@ -215,7 +215,7 @@ def test_redock_remeasures_with_lidar():
 
 
 def test_stuck_off_centre_robot_does_not_freeze_fleet():
-    """Day 28 (Isaac run): an idle robot that stops 0.14 m off its cell centre
+    """An idle robot that stops 0.14 m off its cell centre
     used to block every lockstep traffic tick. The watchdog counts a robot
     that stood still for settle_s inside its target cell as arrived."""
     ex = make()
@@ -247,7 +247,7 @@ def test_stuck_off_centre_robot_does_not_freeze_fleet():
 
 
 def test_missed_pick_redocks_once_then_succeeds():
-    """Day 29: the first pick attempt misses (box just outside the grip
+    """The first pick attempt misses (box just outside the grip
     tolerance); the robot re-docks once and the second attempt succeeds."""
     ex = make()
     ex.submit("box_00", "shelf_D")

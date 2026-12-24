@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Day 25 check: full Isaac fleet scenario. 3 robots (AMCL on the saved map),
+# Check: full Isaac fleet scenario. 3 robots (AMCL on the saved map),
 # fleet manager Isaac backend (scripts/fleet_isaac.py: nearest-free assignment,
 # traffic reservations, shelf docking, per-robot lift/gripper), 6 chained
 # pick/drop tasks sent over /fleet/tasks by scripts/fleet_client.py.

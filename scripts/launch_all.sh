@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Single launch script for the whole stack (Day 24):
+# Single launch script for the whole stack:
 #   sim (run_sim.sh) + Nav2 (AMCL on the packaged map, or --slam) + task_manager
 #
 #   scripts/launch_all.sh [--slam] [--seconds N] [--no-tasks] [--no-health]
@@ -12,13 +12,13 @@
 # The stack stops when the sim run time (--seconds, default 600, cap 840)
 # ends, when any part dies, or on Ctrl-C / SIGTERM; all child processes are
 # stopped and Kit leftovers removed. Prints `ALL_STOPPED` at the end.
-# --record (Day 25) records a short, filtered rosbag (mcap, zstd) of $BAG_TOPICS
+# --record records a short, filtered rosbag (mcap, zstd) of $BAG_TOPICS
 # into DIR (default out/bags/run_<date>_<time>); recording starts with Nav2 and
 # is stopped first (SIGINT) on shutdown so the bag is closed cleanly.
-# --media (Day 26) captures overview + chase camera PNGs (480x270, every 0.5
+# --media captures overview + chase camera PNGs (480x270, every 0.5
 # sim-s) into DIR (default out/media/run_<date>_<time>) and, after the sim has
 # stopped, turns them into DIR/{overview,chase,demo}.mp4 (scripts/make_video.sh).
-# --fleet (Day 26) runs the 3-robot fleet stack instead (scripts/launch_fleet.sh;
+# --fleet runs the 3-robot fleet stack instead (scripts/launch_fleet.sh;
 # accepts --seconds, --tasks, --record [DIR], --media [DIR]).
 # Logs: out/logs/launch_all_{sim,nav2,tm,health,bag,video}.log (override the prefix
 # with LAUNCH_ALL_LOG_PREFIX).

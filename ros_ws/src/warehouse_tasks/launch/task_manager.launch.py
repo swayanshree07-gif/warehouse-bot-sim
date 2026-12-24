@@ -1,4 +1,4 @@
-"""MoveBox task manager (Day 19).
+"""MoveBox task manager.
 
   ros2 launch warehouse_tasks task_manager.launch.py [backend:=mock|ros]
       [use_sim_time:=true] [mock_fail:=navigate:unreachable] [lidar_dock:=true]

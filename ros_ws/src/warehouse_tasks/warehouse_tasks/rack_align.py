@@ -1,6 +1,6 @@
-"""Lidar rack-face measurement for precise docking (Day 20). Pure Python.
+"""Lidar rack-face measurement for precise docking. Pure Python.
 
-AMCL alone leaves 2-7 cm of error at the dock pose (Day 20 baseline: 2/5
+AMCL alone leaves 2-7 cm of error at the dock pose (baseline: 2/5
 trials within 3 cm). The rack itself is the best reference: from the Nav2
 approach pose, facing the rack, the 2D scan sees the rack's front face as one
 straight segment that ends at both rack corners. `measure_face` fits that line

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Days 22-23 check: queued MoveBox tasks with failure handling, verified
+# Check: queued MoveBox tasks with failure handling, verified
 # against the sim's ground-truth /boxes topic. One sim run:
 #  1. /boxes matches the registry's initial placement, ~10 Hz, frame map
 #  2. /sim/remove_box box_03 (the box "goes missing"); /boxes shows it off-slot
