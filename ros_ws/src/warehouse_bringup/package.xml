@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <package format="3">
   <name>warehouse_bringup</name>
-  <version>0.1.0</version>
+  <version>1.0.0</version>
   <description>Launch files and robot description for the Isaac Sim warehouse robot.</description>
   <maintainer email="swayanshree71@gmail.com">Swayanshree</maintainer>
   <license>MIT</license>
