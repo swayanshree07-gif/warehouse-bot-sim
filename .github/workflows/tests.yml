@@ -22,7 +22,7 @@ jobs:
       - name: Install Python packages
         run: |
           python3 -m venv .venv
-          .venv/bin/pip install -q pytest numpy pyyaml
+          .venv/bin/pip install -q pytest numpy pyyaml pillow
       - name: Test
         run: |
           .venv/bin/python -m pytest -q tests/
