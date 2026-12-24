@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <package format="3">
   <name>warehouse_tasks</name>
-  <version>0.1.0</version>
+  <version>1.0.0</version>
   <description>MoveBox task manager for the Isaac Sim warehouse robot: action server and pick/place state machine.</description>
   <maintainer email="maintainer@example.com">Swayanshree</maintainer>
   <license>MIT</license>

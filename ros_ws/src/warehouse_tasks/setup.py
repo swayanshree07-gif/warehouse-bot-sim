@@ -6,7 +6,7 @@ PKG = "warehouse_tasks"
 
 setup(
     name=PKG,
-    version="0.1.0",
+    version="1.0.0",
     packages=[PKG],
     data_files=[
         ("share/ament_index/resource_index/packages", [f"resource/{PKG}"]),
