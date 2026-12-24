@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Day 5 check: the sim publishes /odom, TF odom->base_link and /joint_states.
+# Check: the sim publishes /odom, TF odom->base_link and /joint_states.
 # Probes the topics while standing (rates >= 20 Hz), drives 0.5 m/s x 2 s then
 # 1 rad/s x 1.5 s, probes again, and compares odom/TF/wheel joint deltas with the
 # ground-truth POSE lines from sim/run_sim.py. Exit 0 = PASS.

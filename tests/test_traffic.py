@@ -1,4 +1,4 @@
-"""Day 16: traffic manager - reservations, deadlock detection, priority yield."""
+"""Traffic manager - reservations, deadlock detection, priority yield."""
 import os
 import sys
 

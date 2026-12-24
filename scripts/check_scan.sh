@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Day 6 check: the PhysX raycast lidar publishes /scan (+ static TF
+# Check: the PhysX raycast lidar publishes /scan (+ static TF
 # base_link->laser) and its ranges match a 2D ground-truth raycast of the
 # layout (sim/geometry2d.py) within 5 cm, at the start pose and after driving.
 # Exit 0 = PASS. Log: out/logs/check_scan.log

@@ -1,4 +1,4 @@
-"""The health check must expect exactly the lifecycle nodes nav2.launch.py starts (Day 24)."""
+"""The health check must expect exactly the lifecycle nodes nav2.launch.py starts."""
 import ast
 import os
 

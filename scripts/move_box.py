@@ -1,4 +1,4 @@
-"""MoveBox action client (Day 19).
+"""MoveBox action client.
 
   python3 scripts/move_box.py BOX SHELF [SLOT] [--cancel-after S] [--timeout S]
 Sends a goal to /move_box, prints `MOVE_BOX_ACCEPTED` once accepted, `MOVE_BOX_FEEDBACK state= progress=` lines

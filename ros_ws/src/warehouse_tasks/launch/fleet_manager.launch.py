@@ -1,4 +1,4 @@
-"""Fleet manager (Day 23).
+"""Fleet manager.
 
   ros2 launch warehouse_tasks fleet_manager.launch.py [backend:=light] [tick_period:=0.05]
 """

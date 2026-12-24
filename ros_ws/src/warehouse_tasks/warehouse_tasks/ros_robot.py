@@ -1,4 +1,4 @@
-"""Real robot backend for the MoveBox state machine (Day 19, used from Day 21).
+"""Real robot backend for the MoveBox state machine.
 
 All calls block the calling thread (the action server's execute callback) and
 wait on futures/messages that the node's MultiThreadedExecutor delivers in
@@ -6,7 +6,7 @@ other threads, so every subscription/client here uses a reentrant group.
 
   navigate  nav2_msgs/NavigateToPose on `navigate_to_pose` (map frame)
   dock      at the approach pose, face the rack and measure its front face with
-            the lidar (rack_align, Day 20): that gives the dock pose relative to
+            the lidar (rack_align): that gives the dock pose relative to
             the robot, which becomes an odom-frame target; back up first if the
             lateral error is large, then line-track forward to it and turn to
             its yaw. Falls back to the AMCL dock (TF map->base_link) if the rack
@@ -15,7 +15,7 @@ other threads, so every subscription/client here uses a reentrant group.
   lift      std_msgs/Float64 `lift/command`, wait for `lift/height`
   attach    std_srvs/Trigger `gripper/attach` / `gripper/detach`
   box_states / box_position  warehouse_interfaces/BoxStates `boxes` (sim
-            ground truth, Day 23): the task manager's belief sync and the
+            ground truth): the task manager's belief sync and the
             result's place_error
 """
 import math

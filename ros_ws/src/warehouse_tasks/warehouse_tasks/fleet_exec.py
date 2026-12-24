@@ -1,4 +1,4 @@
-"""Fleet executor for real (continuous) robots (Day 25), pure Python.
+"""Fleet executor for real (continuous) robots, pure Python.
 
 Runs FleetManager tasks on robots that report continuous map-frame poses and
 take (v, w) commands - the Isaac fleet. Same task semantics as LightSim
@@ -31,7 +31,7 @@ TRAFFIC = ("idle", "to_pick", "to_drop")
 
 
 def dock_cmd(pose, target, yaw, v_max=0.12, tol=0.005):
-    """Track the line through `target` with direction `yaw` (line_track, Day 20),
+    """Track the line through `target` with direction `yaw` (line_track),
     forward if the target is ahead, else in reverse. Returns (v, w, arrived)."""
     remaining, _ = errors(pose, target, yaw)
     v, w, ok, _, _ = track_cmd(pose, target, yaw, reverse=remaining < 0, v_max=v_max, tol=tol)
@@ -69,7 +69,7 @@ class FleetExecutor:
             self.phase[n] = ("idle", -1, 0)
             self.robot_time[n] = {"idle": 0.0, "busy": 0.0, "traffic_wait": 0.0}
         self.target = {n: roadmap.to_world(a.cell) for n, a in self.tm.agents.items()}
-        # Day 26: cells in front of shelf slots (approach cells + neighbours).
+        # Cells in front of shelf slots (approach cells + neighbours).
         # Robots park off these after each task so a carrying robot (box sticks
         # ~0.5 m out in front) never has to turn next to a parked robot.
         self.shelf_front = set()
@@ -79,7 +79,7 @@ class FleetExecutor:
                 self.shelf_front |= {c, *roadmap.neighbors(c)}
         self.progress = {n: (self.t, tuple(p[:2])) for n, p in poses.items()}
         self.stalls = 0
-        # Day 28: lockstep watchdog. Traffic ticks only when every robot is
+        # Lockstep watchdog. Traffic ticks only when every robot is
         # within `tol` of its cell centre; in Isaac a robot can stop ~0.14 m
         # off it (wheels/contacts) and the whole fleet froze. A robot that has
         # stood still `settle_s` s inside its target cell counts as arrived.
@@ -87,7 +87,7 @@ class FleetExecutor:
         self.settle_s, self.settle_moved = 5.0, 0.02
         self.settled = 0
         self._settled_logged = set()
-        # Day 27: shelf lock. Neighbour slots are 0.5 m apart, less than a
+        # Shelf lock. Neighbour slots are 0.5 m apart, less than a
         # robot plus a carried box, so only one robot at a time may travel to,
         # dock at or undock from a shelf. The lock is taken when a leg starts
         # and released once the robot has left that shelf's front cells.
@@ -101,7 +101,7 @@ class FleetExecutor:
         self.lock = {}          # shelf id -> robot name
         self.leaving = {}       # robot name -> shelf id it still holds while leaving
         self.lock_waits = 0
-        # Day 27: on a drop re-dock, re-measure the rack with the lidar after
+        # On a drop re-dock, re-measure the rack with the lidar after
         # backing up (instead of a blind shift) and apply the accumulated
         # held-box offset to the fresh measurement.
         self.box_off, self.remeasure = {}, set()
@@ -212,7 +212,7 @@ class FleetExecutor:
                             o.path, o.goal = route, route[-1]
                             self._log(f"{n} stalled; {o.name} steps aside")
 
-    # ---- shelf lock (Day 27) ---------------------------------------------
+    # ---- shelf lock ---------------------------------------------
     def _leg_shelf(self, tid, pick):
         return self.fleet.tasks[tid].plan["src_shelf" if pick else "dst_shelf"]
 
@@ -246,7 +246,7 @@ class FleetExecutor:
         of robots waiting for a lock."""
         for n, shelf in list(self.leaving.items()):
             a = self.tm.agents[n]
-            # physical cell, not "at target": Day 27 Isaac run 2 froze because a
+            # physical cell, not "at target": Isaac run 2 froze because a
             # parked robot never settled within tol of its cell centre
             if a.cell not in self.shelf_cells[shelf] \
                     and self._cell(self.poses[n]) not in self.shelf_cells[shelf]:
@@ -275,7 +275,7 @@ class FleetExecutor:
         ph, tid, _ = self.phase[name]
         task = self.fleet.tasks[tid]
         if not ok and ph == "pick" and self.pick_retry.get(name, 0) < 1:
-            # Day 29: a pick just outside the grip tolerance -> back up,
+            # A pick just outside the grip tolerance -> back up,
             # re-measure the rack with the lidar and dock again, once.
             self.pick_retry[name] = self.pick_retry.get(name, 0) + 1
             self._log(f"{name} pick of {task.box_id} missed; re-docking once")
@@ -490,7 +490,7 @@ class FleetExecutor:
     def _place_fix(self, n, tid, slot, goal, sub, tol=0.05, max_fix=2):
         """Before a drop: the virtual gripper keeps the box's pick-time offset,
         so check where the held box really is (place_error_fn, e.g. /boxes)
-        and re-dock (up to max_fix times, Day 26: one re-dock could stop short)
+        and re-dock (up to max_fix times, one re-dock could stop short)
         with the dock goal shifted by the error. Returns True if a re-dock was
         started."""
         if self.place_error_fn is None or self.fixed.get(n, 0) >= max_fix:

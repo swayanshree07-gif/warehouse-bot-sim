@@ -1,4 +1,4 @@
-"""Day 15: fleet core - nearest free robot assignment, queueing, claims."""
+"""Fleet core - nearest free robot assignment, queueing, claims."""
 import os
 import sys
 

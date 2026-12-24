@@ -1,1 +1,1 @@
-"""Warehouse task manager (Days 19+)."""
+"""Warehouse task manager."""

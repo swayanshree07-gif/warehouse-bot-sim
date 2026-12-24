@@ -1,4 +1,4 @@
-# slam_toolbox online async mapping for the warehouse robot (Day 9).
+# slam_toolbox online async mapping for the warehouse robot.
 # Based on /opt/ros/jazzy/share/slam_toolbox/config/mapper_params_online_async.yaml;
 # changed: map_update_interval 2 s, max_laser_range 12 m, minimum travel
 # 0.2 m / 0.2 rad (small room) checked precisely (heading counts too),

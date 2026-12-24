@@ -1,4 +1,4 @@
-"""Nav2 config (Day 12) stays consistent with the robot, sensor and launch file."""
+"""Nav2 config stays consistent with the robot, sensor and launch file."""
 import ast
 import re
 import sys

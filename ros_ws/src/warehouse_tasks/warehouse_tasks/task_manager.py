@@ -1,4 +1,4 @@
-"""task_manager node: MoveBox action server on /move_box (Day 19).
+"""task_manager node: MoveBox action server on /move_box.
 
   ros2 run warehouse_tasks task_manager --ros-args -p backend:=mock
   ros2 launch warehouse_tasks task_manager.launch.py backend:=ros
@@ -8,11 +8,11 @@ Parameters
   backend    "mock" (no sim, MockRobot) or "ros" (Nav2 + gripper services)
   mock_step_time  seconds per mocked step (default 0.2)
   mock_fail  "method:message" makes that mocked call fail, e.g. "navigate:unreachable"
-  lidar_dock true (default): dock on the lidar rack-face measurement (Day 20);
-             false: AMCL-only dock (the Day 21 behaviour)
+  lidar_dock true (default): dock on the lidar rack-face measurement;
+             false: AMCL-only dock (the behaviour)
   ground_truth  true (default): before each goal, sync the box belief from the
              backend's box_states() (/boxes from the sim; MockRobot's own state)
-  mock_missing  comma-separated box ids the mock robot cannot find (Day 22 test)
+  mock_missing  comma-separated box ids the mock robot cannot find (test)
 
 Goals are accepted and run one at a time in arrival order: each accepted goal
 gets a ticket and waits for its turn (FIFO; a plain Lock does not guarantee

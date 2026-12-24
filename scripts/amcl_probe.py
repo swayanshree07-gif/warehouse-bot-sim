@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Print the latest /robotN/amcl_pose of each fleet robot (Day 20).
+"""Print the latest /robotN/amcl_pose of each fleet robot.
 
   python3 scripts/amcl_probe.py [timeout_s]
 Prints `AMCL robot1=x,y,yaw_deg robot2=... robot3=...` (map frame) and exits 0,

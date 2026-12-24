@@ -1,4 +1,4 @@
-"""Day 15: the shelf/box registry agrees with the scene builder's layout and
+"""The shelf/box registry agrees with the scene builder's layout and
 its robot poses are usable (inside the room, collision free, free on the map).
 Run: python3 -m pytest -q tests/
 """

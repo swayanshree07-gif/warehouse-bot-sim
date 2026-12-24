@@ -1,5 +1,5 @@
 """Read one /boxes (warehouse_interfaces/BoxStates) message and compare it with
-the expected placement (Day 23).
+the expected placement.
 
   python3 scripts/boxes_probe.py [--expect box_09=shelf_D:1,box_03=-] [--rate]
 Expected = the registry's initial placement, overridden by --expect

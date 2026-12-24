@@ -17,7 +17,7 @@ EXTENSIONS = (
 
 
 def _t(ns, name):
-    """Topic name inside namespace ns (Day 19 fleet); '' keeps the old topic."""
+    """Topic name inside namespace ns (fleet); '' keeps the old topic."""
     return f"{ns}/{name}" if ns else name
 
 

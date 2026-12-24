@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Day 19 check: task_manager MoveBox action server with the mock backend (no sim).
+# Check: task_manager MoveBox action server with the mock backend (no sim).
 #  1. box_09 -> shelf_D (auto slot): succeeds into slot 1, feedback lists all 8 states
 #  2. box_99 -> shelf_D: aborts "unknown box"
 #  3. box_00 -> shelf_D slot 1: aborts "slot occupied" (the belief was updated by 1)
@@ -7,7 +7,7 @@
 #     after the other; first gets slot 0 (freed by 1), second gets slot 2
 #  5. box_02 -> shelf_A slot 0 with --cancel-after: result canceled
 #  6. a second node with mock_fail=navigate:unreachable: aborts "NAV_TO_PICK failed"
-#  7. a third node with mock_missing=box_03 (ground-truth sync, Day 22/23):
+#  7. a third node with mock_missing=box_03 (ground-truth sync):
 #     box_03 aborts "missing", box_04 still succeeds with place_error 0
 # Exit 0 = PASS. Logs: out/logs/check_task_manager*.log
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Days 16-17 check: lift command over ROS 2 and box attach/detach in the sim.
+# Check: lift command over ROS 2 and box attach/detach in the sim.
 # The robot spawns at the registry dock pose of shelf_D slot 0 (box_09) and
 #  1. lift -> 0.25 m and back to 0 via /lift/command, each within 1 cm
 #  2. detach with nothing held must fail; attach must return box_09

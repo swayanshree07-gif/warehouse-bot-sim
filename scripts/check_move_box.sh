@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Day 21 check: end-to-end MoveBox in the sim. Starts the sim (spawn world
+# Check: end-to-end MoveBox in the sim. Starts the sim (spawn world
 # -2,0,0 = map origin), Nav2 + AMCL on the packaged map and the task_manager
 # with backend:=ros, then sends MoveBox goals with scripts/move_box.py.
 # Default goal: box_09 -> shelf_D (first free slot = 1). Passes if every goal

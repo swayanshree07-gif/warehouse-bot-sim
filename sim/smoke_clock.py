@@ -1,4 +1,4 @@
-"""Day 1 smoke test: headless Isaac Sim + ROS 2 bridge publishing /clock.
+"""Smoke test: headless Isaac Sim + ROS 2 bridge publishing /clock.
 
 Builds a trivial stage (ground plane + falling cube), adds an action graph that
 publishes simulation time on /clock, plays the timeline for --seconds of wall

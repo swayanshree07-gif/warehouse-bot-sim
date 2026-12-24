@@ -1,4 +1,4 @@
-"""Day 3 check: diff-drive robot drives straight, turns, lifts; never flips.
+"""Check: diff-drive robot drives straight, turns, lifts; never flips.
 
 Usage (via scripts/check_robot.sh): python sim/check_robot.py
 Builds warehouse + robot headless, saves out/warehouse_robot.usd, then

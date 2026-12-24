@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Day 1 check: headless Isaac Sim publishes /clock on ROS_DOMAIN_ID=21.
+# Check: headless Isaac Sim publishes /clock on ROS_DOMAIN_ID=21.
 # Starts the sim (under timeout), waits for SMOKE_READY, then receives /clock
 # messages with the ROS 2 CLI. Exit 0 = PASS. Log: out/logs/smoke_clock.log
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Day 23 check: fleet_manager node on the light sim backend (no GPU).
+# Check: fleet_manager node on the light sim backend (no GPU).
 # Sends 6 tasks + 1 malformed task over /fleet/tasks; PASS iff all 6 are done,
 # the bad one is rejected, every task has a robot, >= 2 robots were used,
 # 0 collisions, min separation >= 0.5 m, status carries metrics.

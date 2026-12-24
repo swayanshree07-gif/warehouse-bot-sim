@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify a FLEET_STATUS JSON (stdin) for check_fleet_manager.sh (Day 23)."""
+"""Verify a FLEET_STATUS JSON (stdin) for check_fleet_manager.sh."""
 import json
 import sys
 

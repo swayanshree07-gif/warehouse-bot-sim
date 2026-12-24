@@ -3,7 +3,7 @@
 Used by the scene builder (sim/scene.py), and later by map checks and the
 shelf/box registry. Units: metres, Z up, origin at the room centre.
 
-Decision (Day 2): shelves are solid low racks (lidar-visible, simple collision
+Decision: shelves are solid low racks (lidar-visible, simple collision
 boxes). Boxes sit in slots on the rack top; the robot will lift/attach them.
 """
 from dataclasses import dataclass, field

@@ -1,14 +1,14 @@
-"""Shelf/box registry (Day 15): generated from warehouse_layout + robot_params.
+"""Shelf/box registry: generated from warehouse_layout + robot_params.
 
   python3 sim/registry_gen.py           # rewrite ros_ws/src/warehouse_bringup/config/registry.yaml
   python3 sim/registry_gen.py --check   # exit 1 if the checked-in registry is stale
 
-The registry is what the task manager (Days 19+) reads: every shelf, its slots
+The registry is what the task manager reads: every shelf, its slots
 and, per slot, two robot poses in the **map** frame (map = world - spawn, the
 spawn pose is world (-2, 0, yaw 0), see README):
   approach  Nav2 goal, APPROACH_STANDOFF from the slot centre, facing the rack
   dock      final pose for the gripper, DOCK_STANDOFF (= GRIP_REACH) from the
-            slot centre; reached with a precise docking controller (Day 20)
+            slot centre; reached with a precise docking controller
 Poses are [x, y, yaw_deg]. Every rack is served from the side that faces the
 central aisle (y = 0), which is 1.8+ m wide. `boxes` gives the initial box
 placement (box id -> shelf, slot); 12 slots, 10 boxes, so shelf_D slots 1 and 2

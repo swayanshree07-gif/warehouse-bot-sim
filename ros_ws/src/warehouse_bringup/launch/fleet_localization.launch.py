@@ -1,4 +1,4 @@
-"""Localization for the 3-robot fleet on the saved map (Day 20).
+"""Localization for the 3-robot fleet on the saved map.
 
   ros2 launch warehouse_bringup fleet_localization.launch.py
 

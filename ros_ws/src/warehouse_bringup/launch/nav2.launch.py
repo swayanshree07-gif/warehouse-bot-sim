@@ -1,7 +1,7 @@
-"""Nav2 on the saved warehouse map with AMCL (Day 12).
+"""Nav2 on the saved warehouse map with AMCL.
 
   ros2 launch warehouse_bringup nav2.launch.py [map:=/path/map.yaml]
-  ros2 launch warehouse_bringup nav2.launch.py slam:=true    (Day 14)
+  ros2 launch warehouse_bringup nav2.launch.py slam:=true   
 
 Needs the sim running (scripts/run_sim.sh --start=-2,0,0): /clock, /scan,
 /odom, TF odom->base_link. Starts robot_state_publisher (description.launch.py),

@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
-# Day 27 check: the full demo works N times in a row within the resource budget.
+# Check: the full demo works N times in a row within the resource budget.
 #   scripts/check_robustness.sh [N] [--slam]      (default N=3, ~4 min per run)
 # Runs scripts/check_launch_all.sh N times back to back (each run: launch_all
 # with bag + media, health check, one MoveBox task, clean stop, bag + media
 # checks, no leftovers). Meanwhile samples every 2 s:
 #   - GPU memory used (nvidia-smi, whole GPU; baseline taken before run 1)
 #   - system RAM used (free -m) and swap used
-# PASS = N/N runs passed, peak VRAM < 7000 MiB (CLAUDE.md: 8 GB card) and
+# PASS = N/N runs passed, peak VRAM < 7000 MiB (8 GB card) and
 # peak RAM used < 14500 MiB (16 GB machine). Prints a ROBUST {json} summary.
 # Logs: out/logs/check_robustness*.log (each run's own logs are overwritten
 # by the next run; the per-run check output is kept as _run<i>.log).

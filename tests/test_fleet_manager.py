@@ -1,4 +1,4 @@
-"""Day 23: pure helpers of the fleet_manager node (no ROS spin)."""
+"""Pure helpers of the fleet_manager node (no ROS spin)."""
 import json
 import os
 import sys

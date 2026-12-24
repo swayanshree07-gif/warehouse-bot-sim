@@ -1,4 +1,4 @@
-# Project lint config (Day 28). Run: /usr/bin/python3 -m flake8
+# Project lint config. Run: /usr/bin/python3 -m flake8
 # Style-only plugin codes (quotes Q, docstrings D, import order I) are not enforced.
 [flake8]
 max-line-length = 120

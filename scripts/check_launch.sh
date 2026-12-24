@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Day 7 check: scripts/run_sim.sh brings the sim up with all topics, the robot
+# Check: scripts/run_sim.sh brings the sim up with all topics, the robot
 # can be driven, and SIGTERM shuts everything down cleanly (graceful SIM_DONE,
 # no leftover sim/Kit processes). Exit 0 = PASS.
 # Logs: out/logs/check_launch.log (launcher), out/logs/check_launch_sim.log (sim)
@@ -45,7 +45,7 @@ done
 timeout 20 ros2 topic echo --once --no-daemon --qos-durability transient_local --qos-reliability reliable /tf_static >/dev/null 2>&1 \
   && ok "message on /tf_static" || fail "no message on /tf_static"
 
-# robot_state_publisher (Day 8) on top of the sim: wheel/lift TFs from the
+# robot_state_publisher on top of the sim: wheel/lift TFs from the
 # sim's /joint_states must resolve all the way from odom.
 if [ -f "$ROOT/ros_ws/install/local_setup.bash" ]; then
   setsid timeout 120 ros2 launch warehouse_bringup description.launch.py >"$ROOT/out/logs/check_launch_rsp.log" 2>&1 &

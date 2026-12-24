@@ -1,4 +1,4 @@
-"""Line-tracking control law for docking/undocking (Day 20). Pure Python.
+"""Line-tracking control law for docking/undocking. Pure Python.
 
 The dock and approach poses of a slot lie on one line (the slot's access
 line, direction = dock yaw). Docking drives forward along it until the

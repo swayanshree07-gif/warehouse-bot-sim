@@ -1,4 +1,4 @@
-"""Headless camera capture (Day 26): PNG frames from low-res render products.
+"""Headless camera capture: PNG frames from low-res render products.
 
 Import after SimulationApp exists. Two cameras:
   - "overview": fixed, high in a room corner looking at the whole warehouse;

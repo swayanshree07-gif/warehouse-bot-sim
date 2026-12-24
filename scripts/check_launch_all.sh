@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Day 24 check: the single launch script brings the whole stack up.
+# Check: the single launch script brings the whole stack up.
 #   scripts/check_launch_all.sh [--slam | --supervise]
 #  1. scripts/launch_all.sh prints ALL_READY (its own health check passed)
 #  2. scripts/health_check.py passes again, run from outside
@@ -7,10 +7,10 @@
 #     place_error < 0.05 m, and /boxes shows box_09 on shelf_D:1
 #  4. SIGTERM to launch_all.sh -> ALL_STOPPED within 120 s, and no sim, Kit,
 #     Nav2, slam_toolbox, task_manager or rosbag processes are left
-#  5. (Day 25) the run was recorded with --record into out/bags/<check name>:
+#  5. the run was recorded with --record into out/bags/<check name>:
 #     scripts/check_bag.py passes (< 300 MB, all key topics have messages)
 #     and `ros2 bag info` can read it
-#  6. (Day 26) camera frames were captured with --media into
+#  6. camera frames were captured with --media into
 #     out/media/<check name>: scripts/check_media.py passes (frames, not blank,
 #     robot moved, overview/chase/demo.mp4 readable)
 # --supervise instead checks the supervision path: launch_all.sh with a 45 s

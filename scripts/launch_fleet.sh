@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Fleet mode of the single launch script (Day 26). Called by
+# Fleet mode of the single launch script. Called by
 #   scripts/launch_all.sh --fleet [--seconds N] [--tasks] [--record [DIR]] [--media [DIR]]
 # Starts: Isaac fleet sim (3 robots, sim/run_fleet_sim.py), per-robot AMCL
 # (fleet_localization.launch.py), the fleet manager Isaac backend

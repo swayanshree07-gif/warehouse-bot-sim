@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Day 4 check: /cmd_vel on domain 21 drives the sim robot (OmniGraph
+# Check: /cmd_vel on domain 21 drives the sim robot (OmniGraph
 # ROS2SubscribeTwist -> DifferentialController -> ArticulationController).
 # Publishes 0.5 m/s for 2 s, then 1 rad/s for 2 s, and checks the ground-truth
 # pose (POSE lines from sim/run_sim.py). Exit 0 = PASS. Log: out/logs/check_cmd_vel.log

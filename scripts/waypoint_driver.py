@@ -7,7 +7,7 @@
 Odom starts at the robot's pose at sim start (x forward). Prints
 `WAYPOINT_DONE x= y= yaw=` at the end; exit 1 on timeout. Speeds stay well
 below robot limits so the in-place turns don't slip much. Used by
-scripts/check_slam.sh (Day 9) and the exploration route (Day 10).
+scripts/check_slam.sh and the exploration route.
 """
 import math
 import sys

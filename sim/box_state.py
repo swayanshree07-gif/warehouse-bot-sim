@@ -1,4 +1,4 @@
-"""Ground-truth box -> shelf slot classification (Day 23). Pure Python.
+"""Ground-truth box -> shelf slot classification. Pure Python.
 
 Used by sim/box_handler.py to fill warehouse_interfaces/BoxStates on /boxes
 and by tests. Positions are box centres in the *map* frame (registry frame).

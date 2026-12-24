@@ -1,4 +1,4 @@
-"""Day 20: lidar rack-face measurement on perfect synthetic scans (sim/geometry2d)."""
+"""Lidar rack-face measurement on perfect synthetic scans (sim/geometry2d)."""
 import math
 import os
 import random

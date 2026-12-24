@@ -1,4 +1,4 @@
-"""Online async SLAM (Day 9): robot description + slam_toolbox, sim time.
+"""Online async SLAM: robot description + slam_toolbox, sim time.
 
   ros2 launch warehouse_bringup slam.launch.py
 

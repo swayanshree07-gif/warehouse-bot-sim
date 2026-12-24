@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Day 20 check: AMCL x3 on the saved map for the 3-robot Isaac scene.
+# Check: AMCL x3 on the saved map for the 3-robot Isaac scene.
 # Starts sim/run_fleet_sim.py + fleet_localization.launch.py, reads
 # /robotN/amcl_pose at start, then drives robot2 1 m forward and robot3 0.6 m
 # backward and reads them again. PASS = every robot's AMCL pose is within 0.2 m

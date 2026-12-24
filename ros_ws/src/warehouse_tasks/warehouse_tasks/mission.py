@@ -1,4 +1,4 @@
-"""MoveBox pick/place state machine (Day 19). Pure Python, no ROS imports.
+"""MoveBox pick/place state machine. Pure Python, no ROS imports.
 
 The state machine drives a *robot backend* with this interface (every method
 returns (ok: bool, message: str) and blocks until the step is done):

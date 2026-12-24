@@ -1,4 +1,4 @@
-"""Generate the robot URDF from robot_params (pure Python, Day 8).
+"""Generate the robot URDF from robot_params (pure Python).
 
   python3 sim/urdf_gen.py            # rewrite ros_ws/src/warehouse_bringup/urdf/warehouse_bot.urdf
   python3 sim/urdf_gen.py --check    # exit 1 if the checked-in URDF is stale

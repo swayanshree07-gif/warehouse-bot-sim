@@ -1,4 +1,4 @@
-"""Docking accuracy trials (plan Day 20).
+"""Docking accuracy trials.
 
   python3 scripts/dock_probe.py --sim-log out/logs/x_sim.log [--start=-2,0,0]
       [--slot shelf_A:1 ...] [--max-pos-err 0.03] [--max-yaw-err 3.0]
@@ -52,7 +52,7 @@ def main():
     ap.add_argument("--max-pos-err", type=float, default=0.03)
     ap.add_argument("--max-yaw-err", type=float, default=3.0)
     ap.add_argument("--registry", default="")
-    ap.add_argument("--no-lidar", action="store_true", help="AMCL-only dock (Day 20 baseline)")
+    ap.add_argument("--no-lidar", action="store_true", help="AMCL-only dock (baseline)")
     a = ap.parse_args()
     sx, sy, syaw = (float(v) for v in a.start.split(","))
     start = (sx, sy, math.radians(syaw))

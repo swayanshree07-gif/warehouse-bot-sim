@@ -1,4 +1,4 @@
-"""Day 22/23: ground-truth box classification (sim/box_state.py), the task
+"""Ground-truth box classification (sim/box_state.py), the task
 manager's belief sync (Registry.sync / slot_at) and the missing-box path."""
 import os
 import sys
