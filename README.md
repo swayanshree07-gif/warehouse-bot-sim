@@ -1,5 +1,7 @@
 # warehouse-bot-sim
 
+[![tests](https://github.com/swayanshree07-gif/warehouse-bot-sim/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/swayanshree07-gif/warehouse-bot-sim/actions/workflows/tests.yml)
+
 A simulated warehouse where robots move boxes between shelves. It runs in
 **NVIDIA Isaac Sim 6.2** (headless) and talks **ROS 2 Jazzy**. One robot can
 map the warehouse with SLAM (slam_toolbox), drive with Nav2 and move a box when
